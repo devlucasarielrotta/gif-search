@@ -1,0 +1,39 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`SearchGifBar > should render searchBarcorrectly 1`] = `
+<div>
+  <div
+    class="search-container"
+  >
+    <input
+      id=""
+      name=""
+      placeholder="Buscar"
+      type="text"
+      value=""
+    />
+    <button>
+      Buscar
+    </button>
+  </div>
+</div>
+`;
+
+exports[`SearchGifBar > should render searchBarcorrectly 2`] = `
+<div>
+  <div
+    class="search-container"
+  >
+    <input
+      id=""
+      name=""
+      placeholder="Buscar"
+      type="text"
+      value=""
+    />
+    <button>
+      Buscar
+    </button>
+  </div>
+</div>
+`;
